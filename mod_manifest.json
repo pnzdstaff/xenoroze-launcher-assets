@@ -9,10 +9,12 @@
     "name": "sodium-fabric-0.8.15-beta.2+mc1.21.11.jar",
     "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/sodium-fabric-0.8.15-beta.2+mc1.21.11.jar",
     "sha256": "0771f9c87490e7054c9f4195b4c16d52ca49bd96b007d3bb2712b51bd80480ac"
+    "modrinth_slug": "sodium"
   },
   {
     "name": "modmenu-17.0.1.jar",
     "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/modmenu-17.0.1.jar",
     "sha256": "2eb2d6db9964fcf2e44e2be1e4d172b8c4e829e385c8f31636de94a1708c2076"
+    "modrinth_slug": "modmenu"
   }
 ]
