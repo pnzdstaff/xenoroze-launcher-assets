@@ -2,19 +2,91 @@
   {
     "name": "fabric-api-0.141.6+1.21.11 (1).jar",
     "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/fabric-api-0.141.6+1.21.11 (1).jar",
-    "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f",
-    "modrinth_slug": "fabric-api"
+    "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
   },
   {
     "name": "sodium-fabric-0.8.15-beta.2+mc1.21.11.jar",
     "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/sodium-fabric-0.8.15-beta.2+mc1.21.11.jar",
-    "sha256": "0771f9c87490e7054c9f4195b4c16d52ca49bd96b007d3bb2712b51bd80480ac",
-    "modrinth_slug": "sodium"
+    "sha256": "0771f9c87490e7054c9f4195b4c16d52ca49bd96b007d3bb2712b51bd80480ac"
   },
   {
     "name": "modmenu-17.0.1.jar",
     "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/modmenu-17.0.1.jar",
-    "sha256": "2eb2d6db9964fcf2e44e2be1e4d172b8c4e829e385c8f31636de94a1708c2076",
-    "modrinth_slug": "modmenu"
+    "sha256": "2eb2d6db9964fcf2e44e2be1e4d172b8c4e829e385c8f31636de94a1708c2076"
+  },
+  {
+    "name": "Axiom-6.1.5-for-MC1.21.11.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/Axiom-6.1.5-for-MC1.21.11.jar",
+    "sha256": "8ffb540ef8d747f01cb2573a33555cc1e959f7a2fb117d30a2c821582627f4b4"
+  },
+  {
+    "name": "BiomesOPlenty-fabric-1.21.11-21.11.0.32.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/BiomesOPlenty-fabric-1.21.11-21.11.0.32.jar",
+    "sha256": "89d39707bc095516ba1bf4f162628dfba51dd58a3bcac14c74a14ffefc18f00a"
+  },
+  {
+    "name": "CustomPlayerModels-Fabric-1.21.11-0.6.27a.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/CustomPlayerModels-Fabric-1.21.11-0.6.27a.jar",
+    "sha256": "ccb01c88a46a2ec1253d469261a8c58de7bd6277eec8c40cc680e875c4480b87"
+  },
+  {
+    "name": "Origins-Legacy-1.12.18+1.21.11.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/Origins-Legacy-1.12.18+1.21.11.jar",
+    "sha256": "20700f254f7c931f253b3d365977c2e779780888f7b9d6a4b96fd48104420d2e"
+  },
+  {
+    "name": "ShoulderSurfing-Fabric-1.21.11-5.3.1.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/ShoulderSurfing-Fabric-1.21.11-5.3.1.jar",
+    "sha256": "357d522ab4a1c4f08a109aee0c2a005030249599e038b50556e1b41f00bb4c88"
+  },
+  {
+    "name": "TalkBalloons-fabric-1.6.6+1.21.11.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/TalkBalloons-fabric-1.6.6+1.21.11.jar",
+    "sha256": "ce3686cd1523e9c2dc495101fb90c22eb1d42ea86c948e0c8dac99a4ccef1df0"
+  },
+  {
+    "name": "TerraBlender-fabric-1.21.11-21.11.0.0.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/TerraBlender-fabric-1.21.11-21.11.0.0.jar",
+    "sha256": "3f0567c194d579677b42dd57eeb912e4e558ca069f4fc525213d182e60113772"
+  },
+  {
+    "name": "audioplayer-fabric-2.5.2+1.21.11.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/audioplayer-fabric-2.5.2+1.21.11.jar",
+    "sha256": "54e8e21a8f3ad18d57ca0af22497793c220c7e8a81abdc9b5c19e36c5e9ec25a"
+  },
+  {
+    "name": "emotecraft-fabric-for-MC1.21.11-3.2.0-b.build.176.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/emotecraft-fabric-for-MC1.21.11-3.2.0-b.build.176.jar",
+    "sha256": "172890dd2d87c88d2f8d8af061836365a94be2ed6872944e4077e093901d061a"
+  },
+  {
+    "name": "immersive_paintings-fabric-1.21.11-0.7.9.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/immersive_paintings-fabric-1.21.11-0.7.9.jar",
+    "sha256": "2ac34086bf2e4db86b223a5f39e72aef4f92a45d56ad995bd5eadeb361c041ef"
+  },
+  {
+    "name": "jei-1.21.11-fabric-27.55.0.122.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/jei-1.21.11-fabric-27.55.0.122.jar",
+    "sha256": "64427d1a8e897ee30ef51194c60dcbf812cc3a9fa4499ec5976fc566fceb79c3"
+  },
+  {
+    "name": "litematica-fabric-1.21.11-0.26.17.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/litematica-fabric-1.21.11-0.26.17.jar",
+    "sha256": "7524ec104cc062ba7f599e9de53f0f609af24e7780f1e7569c671c47ef09b976"
+  },
+  {
+    "name": "nerb-fabric-0.6.2+1.21.11.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/nerb-fabric-0.6.2+1.21.11.jar",
+    "sha256": "201fd865b0fb7d8ea076118f993b2ed356e9bc565cd8a6afb5608de3ebc34f11"
+  },
+  {
+    "name": "polymorph_plus-fabric-1.4.2+1.21.11.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/polymorph_plus-fabric-1.4.2+1.21.11.jar",
+    "sha256": "afcc3fa84e1a86140b94938015a2bc0a30f0c8adaf63b1f3b1e92778bae3eaa2"
+  },
+  {
+    "name": "voicechat-fabric-1.21.11-2.6.27.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/voicechat-fabric-1.21.11-2.6.27.jar",
+    "sha256": "a03e28287ca1a54e26466a3614237371200b9f10c20c62f90b533a7fab881191"
   }
 ]
