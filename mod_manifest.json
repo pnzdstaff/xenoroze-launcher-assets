@@ -88,5 +88,55 @@
     "name": "voicechat-fabric-1.21.11-2.6.27.jar",
     "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/voicechat-fabric-1.21.11-2.6.27.jar",
     "sha256": "a03e28287ca1a54e26466a3614237371200b9f10c20c62f90b533a7fab881191"
+  },
+  {
+    "name": "ModernNetworking-fabric-2.0.1+1.21.11.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/ModernNetworking-fabric-2.0.1+1.21.11.jar",
+    "sha256": "c2a5fe74b69a99b2e8226444d6b7b181588c4bd42cfc541eda484b4344352ed8"
+  },
+  {
+    "name": "ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric.jar",
+    "sha256": "31a0686904fad1cfdeb1d6b011ac1c2280990d6e76ac2416468147e2246b4db1"
+  },
+  {
+    "name": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+    "sha256": "d26682a52384a51f63d5e052e62d18629c4465edaa39a6d2d094046a3add277b"
+  },
+  {
+    "name": "ShatterLib-FABRIC-0.6.0.9+1.21.11.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/ShatterLib-FABRIC-0.6.0.9+1.21.11.jar",
+    "sha256": "369a448b37a0db80854944f74d84c5f3763362295548848c2f5b44e6e1cf8495"
+  },
+  {
+    "name": "architectury-19.0.1-fabric.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/architectury-19.0.1-fabric.jar",
+    "sha256": "661395d6f0bef0d3a794e2db74df5600c7387ba6fb946b172315977201a667c7"
+  },
+  {
+    "name": "malilib-fabric-1.21.11-0.27.21.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/malilib-fabric-1.21.11-0.27.21.jar",
+    "sha256": "7fd9bafe7ffb8bff45afe4aece81afe1ee1a808543220a2a6f79d8c39e99305e"
+  },
+  {
+    "name": "mezz_config-1.21.11-fabric-0.7.1.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/mezz_config-1.21.11-fabric-0.7.1.jar",
+    "sha256": "a0f9e13240313ae59d169d488b918262833f39dd0b7e85403ce93420f77dc72c"
+  },
+  {
+    "name": "fzzy_config-0.7.7+1.21.11.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/fzzy_config-0.7.7+1.21.11.jar",
+    "sha256": "0bc70f87ac66b7577c73c0b08c23266c1f086f6e90e6b4e5930ddab1dbd74678"
+  },
+  {
+    "name": "PlayerAnimationLibFabric-1.1.13+mc.1.21.11.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/PlayerAnimationLibFabric-1.1.13+mc.1.21.11.jar",
+    "sha256": "aeca071dc88b661aae4b9c0f8cd97fa6b2c109e9f6a27058739ea1534261aed7"
+  },
+  {
+    "name": "GlitchCore-fabric-1.21.11-21.11.0.4.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/GlitchCore-fabric-1.21.11-21.11.0.4.jar",
+    "sha256": "8c5b3912d167640f1911982781578ccfb3fbb11e73fcee319c7ff44045a6e8ef"
   }
 ]
