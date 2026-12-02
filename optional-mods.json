@@ -1,0 +1,25 @@
+{
+  "mods": [
+    {
+      "id": "shoulder-surfing",
+      "name": "Shoulder Surfing Reloaded",
+      "description": "Вид от третьего лица через плечо",
+      "file": "ShoulderSurfing-Fabric-1.21.11-5.3.1.jar",
+      "available": true
+    },
+    {
+      "id": "litematica",
+      "name": "Litematica",
+      "description": "Создание, просмотр и использование схем построек",
+      "file": "litematica-fabric-1.21.11-0.26.17.jar",
+      "available": true
+    },
+    {
+      "id": "axiom",
+      "name": "Axiom",
+      "description": "Расширенные инструменты для строительства",
+      "file": "Axiom-6.1.5-for-MC1.21.11.jar",
+      "available": true
+    }
+  ]
+}
