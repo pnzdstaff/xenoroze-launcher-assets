@@ -1,13 +1,13 @@
 [
   {
-    "name": "Axiom-6.2.1-for-MC1.21.1.jar",
-    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/Axiom-6.2.1-for-MC1.21.1.jar",
-    "sha256": "6314b0a9725fe46b7acc0853b858b1eea36c8111a0dcdd462059d25b0442de7f"
-  },
-  {
     "name": "BetterF3-11.0.3-Fabric-1.21.1.jar",
     "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/BetterF3-11.0.3-Fabric-1.21.1.jar",
     "sha256": "e0e4bb25fbe23b16b7574474ee9fde5cdc9757d05885bc43978f4ea5e8e258ad"
+  },
+  {
+    "name": "Axiom-6.2.1-for-MC1.21.1.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/Axiom-6.2.1-for-MC1.21.1.jar",
+    "sha256": "6314b0a9725fe46b7acc0853b858b1eea36c8111a0dcdd462059d25b0442de7f"
   },
   {
     "name": "BiomesOPlenty-fabric-1.21.1-21.1.0.14.jar",
