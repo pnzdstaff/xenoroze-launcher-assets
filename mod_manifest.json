@@ -75,8 +75,8 @@
     "sha256": "45eaea339da225d036151f1781566fd57359679f565e4677e040e448617db86d"
   },
   {
-    "name": "fabric-language-kotlin-1.14.4+kotlin2.5.0.jar",
-    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/fabric-language-kotlin-1.14.4+kotlin2.5.0.jar",
+    "name": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
     "sha256": "d26682a52384a51f63d5e052e62d18629c4465edaa39a6d2d094046a3add277b"
   },
   {
@@ -85,18 +85,18 @@
     "sha256": "4c5600d49db3939f87be068c7db6c1db281fad51b3eae65b9b1ad2a2968c7c63"
   },
   {
-    "name": "handcrafted-fabric-1.21-4.0.3.jar",
-    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/handcrafted-fabric-1.21-4.0.3.jar",
+    "name": "handcrafted-fabric-1.21.1-4.0.3.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/handcrafted-fabric-1.21.1-4.0.3.jar",
     "sha256": "9609c27e2eeaed4c633ade2d68ad980cfbed0442a10239846a67e9c62bc1b230"
   },
   {
-    "name": "hybrid_aquatic-fabric-1.21-1.7.5.jar",
-    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/hybrid_aquatic-fabric-1.21-1.7.5.jar",
+    "name": "hybrid_aquatic-fabric-1.21.1-1.7.5.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/hybrid_aquatic-fabric-1.21.1-1.7.5.jar",
     "sha256": "e1e74404c99d00f9b4ba2e8c5135d10e0c017691391f0f992c66bbcc31029f85"
   },
   {
-    "name": "immersive_paintings-fabric-1.21-1.0.8.2.jar",
-    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/immersive_paintings-fabric-1.21-1.0.8.2.jar",
+    "name": "immersive_paintings-fabric-1.21.1-0.8.2.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/immersive_paintings-fabric-1.21.1-0.8.2.jar",
     "sha256": "d395c6792bc1584803134b4f022b5927fe3a1e9387f710064c17ee0a5eb57c69"
   },
   {
@@ -110,8 +110,8 @@
     "sha256": "f0321dfe3a0f65de1502cf2f2324542de7e217a90e2e6c15ddabd87ac89f1bfa"
   },
   {
-    "name": "nerb-fabric-0.6.2+1.21.1.jar",
-    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/nerb-fabric-0.6.2+1.21.1.jar",
+    "name": "nerb-fabric-0.6.2.1+1.21.1.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/nerb-fabric-0.6.2.1+1.21.1.jar",
     "sha256": "7dc27ae7563a1006ffa16c81040e68bc64daa9d5059af4ba803f094f647936f5"
   },
   {
@@ -120,8 +120,8 @@
     "sha256": "c74c8583ebf659b9be72d26810f04d8e0f1aa0f75f81cf3344515a099636a8aa"
   },
   {
-    "name": "obscure_tooltips-fabric-1.21-4.2.5.jar",
-    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/obscure_tooltips-fabric-1.21-4.2.5.jar",
+    "name": "obscure_tooltips-fabric-1.21.1-4.2.5.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/obscure_tooltips-fabric-1.21.1-4.2.5.jar",
     "sha256": "48670c1507e100744cc22b7b02eaac154de5288dbed21375b3d2ff2635ee45f9"
   },
   {
@@ -130,8 +130,8 @@
     "sha256": "2af208a84aa27333210dc5a5a8fee06826be8688589d0dcadaa7904c5e6f88dd"
   },
   {
-    "name": "supplementaries-1.21-4.1.6-fabric.jar",
-    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/supplementaries-1.21-4.1.6-fabric.jar",
+    "name": "supplementaries-1.21.1-4.1.6-fabric.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/supplementaries-1.21.1-4.1.6-fabric.jar",
     "sha256": "ddbf2c4c58c406a38d03c480958261936c2c48a39418959cb561997e4b71f8f7"
   },
   {
@@ -140,13 +140,13 @@
     "sha256": "0cbcb6023be1c0988f6ae0477c37f579e3d93ec194cc429f38f1190e94e2e476"
   },
   {
-    "name": "twoplayersonehorse-fabric-1.21-1.0.2.jar",
-    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/twoplayersonehorse-fabric-1.21-1.0.2.jar",
+    "name": "twoplayersonehorse-fabric-1.21.1-1.0.2.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/twoplayersonehorse-fabric-1.21.1-1.0.2.jar",
     "sha256": "2cb258f3c3beb66a1e2e61a3916d53064f44144b77134cf9678be15693c172fd"
   },
   {
-    "name": "voicechat-fabric-1.21-1.2.6.28.jar",
-    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/voicechat-fabric-1.21-1.2.6.28.jar",
+    "name": "voicechat-fabric-1.21.1-2.6.28.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/voicechat-fabric-1.21.1-2.6.28.jar",
     "sha256": "9ac6805a013110cdfe6a5001b4e50cc40bef779a65e6f411e1161b4fb4f2f7c1"
   }
 ]
