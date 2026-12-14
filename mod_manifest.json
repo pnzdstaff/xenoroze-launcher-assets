@@ -148,5 +148,60 @@
     "name": "voicechat-fabric-1.21.1-2.6.28.jar",
     "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/voicechat-fabric-1.21.1-2.6.28.jar",
     "sha256": "9ac6805a013110cdfe6a5001b4e50cc40bef779a65e6f411e1161b4fb4f2f7c1"
+  },
+  {
+    "name": "mezz_config-1.21.1-fabric-0.7.4.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/mezz_config-1.21.1-fabric-0.7.4.jar",
+    "sha256": "f35ac92ee9ea7e3b197cfcc03c4ad25d8a0164e07974d63b02d94058b263b34e"
+  },
+  {
+    "name": "hapi-fabric-1.21.1-1.2.1.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/hapi-fabric-1.21.1-1.2.1.jar",
+    "sha256": "aa77d3542b63d9a48ba1cd2391efe80a21ad1e650fce32d55034085585637081"
+  },
+  {
+    "name": "lithostitched-1.8.1-fabric-21.1.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/lithostitched-1.8.1-fabric-21.1.jar",
+    "sha256": "04980f7e667032fc89c61c4c264565c1564b2808c57da52dcfe427fea1fee1d1"
+  },
+  {
+    "name": "resourcefullib-fabric-1.21-3.0.12.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/resourcefullib-fabric-1.21-3.0.12.jar",
+    "sha256": "93064c5aff85bf5e6385470f311fd1c7de172f58b02fefb1d2920db76f8cd8b5"
+  },
+  {
+    "name": "geckolib-fabric-1.21.1-4.9.6.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/geckolib-fabric-1.21.1-4.9.6.jar",
+    "sha256": "e43820bb3e833aa04d7ceeedbb577e7d09402494920dceb1c782ad5ebb64da8b"
+  },
+  {
+    "name": "fragmentum-5.6.0+1.21.1-fabric.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/fragmentum-5.6.0+1.21.1-fabric.jar",
+    "sha256": "4337a02dcc89bc5562146fe68e3ba7304f3e61758f910a756c10cafd66fe997a"
+  },
+  {
+    "name": "ModernNetworking-fabric-2.0.1+1.21.1.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/ModernNetworking-fabric-2.0.1+1.21.1.jar",
+    "sha256": "59d69fbba0eb2de7b4325d784f3e5127887ae1ce437f434cb30a17d7356523af"
+  },
+  {
+    "name": "moonlight-1.21.1-3.9.6-fabric.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/moonlight-1.21.1-3.9.6-fabric.jar",
+    "sha256": "6ac3a86c6846e06f0db51c630b46b25e6247fa95dd249eb6faab147a231386e9"
+  },
+  {
+    "name": "OctoLib-FABRIC-0.6.3.3+1.21.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/OctoLib-FABRIC-0.6.3.3+1.21.jar",
+    "sha256": "5e2a27c5d0a038096cf2c6a4efaf3e206b45b58701eb7c616663040ab1cfcc43"
+  },
+  {
+    "name": "architectury-13.0.12-fabric.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/architectury-13.0.12-fabric.jar",
+    "sha256": "6caac47b3cdae0bcc6ccfbe31dbecc87dab5f43ac461a87f21c63498e8e90ca5"
+  },
+  {
+    "name": "fzzy_config-0.7.7+1.21.jar",
+    "url": "https://pnzdstaff.github.io/xenoroze-launcher-assets/mods/fzzy_config-0.7.7+1.21.jar",
+    "sha256": "8183d6bf61e2b222bd628e0d3f6a01da50839244054e27ba4532e1768d709b8f"
   }
 ]
